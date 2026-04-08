@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+outputs/
+lpr_project/outputs/
+lpr_project/weights/
+*.pt
+*.safetensors
+*.tar
+*.zip
